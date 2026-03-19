@@ -1,0 +1,10 @@
+# Gemini CLI skill build artifact
+*.skill
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Node dependencies
+/node_modules
+npm-debug.log
